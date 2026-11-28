@@ -26,26 +26,91 @@ document.addEventListener('DOMContentLoaded', () => {
   setInterval(updateTime, 1000);
 
   /* -------------------------------------------------------------
-   * 2. HERO 3D TILT EFFECT
+   * 2. HERO 3D TILT EFFECT (MOUSE, TOUCH & GYRO SUPPORT)
    * ------------------------------------------------------------- */
   const tiltCard = document.getElementById('hero-tilt-card');
   if (tiltCard && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const heroSection = document.getElementById('top');
+    let isInteracting = false;
+    let tiltAnimTimeout = null;
 
-    heroSection.addEventListener('mousemove', (e) => {
-      const rect = heroSection.getBoundingClientRect();
-      const x = e.clientX - rect.left - rect.width / 2;
-      const y = e.clientY - rect.top - rect.height / 2;
-
-      const rotX = -(y / (rect.height / 2)) * 8;
-      const rotY = (x / (rect.width / 2)) * 8;
-
+    function applyTilt(clientX, clientY) {
+      const rect = tiltCard.getBoundingClientRect();
+      const x = clientX - rect.left - rect.width / 2;
+      const y = clientY - rect.top - rect.height / 2;
+      
+      const rotX = -(y / (rect.height / 2)) * 7.5;
+      const rotY = (x / (rect.width / 2)) * 7.5;
+      
+      tiltCard.style.animation = 'none';
       tiltCard.style.transform = `perspective(1000px) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+    }
+
+    function resetTilt() {
+      tiltCard.style.transition = 'transform 0.5s cubic-bezier(0.34, 1.45, 0.64, 1)';
+      tiltCard.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
+      clearTimeout(tiltAnimTimeout);
+      tiltAnimTimeout = setTimeout(() => {
+        tiltCard.style.transition = 'transform 0.15s ease-out';
+        if (!isInteracting) {
+          tiltCard.style.animation = 'cardSubtleFloat 7s ease-in-out infinite alternate';
+        }
+      }, 500);
+    }
+
+    // Mouse tracking (Desktop)
+    heroSection.addEventListener('mousemove', (e) => {
+      isInteracting = true;
+      applyTilt(e.clientX, e.clientY);
     });
 
     heroSection.addEventListener('mouseleave', () => {
-      tiltCard.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
+      isInteracting = false;
+      resetTilt();
     });
+
+    // Touch tracking (Mobile & Tablet)
+    tiltCard.addEventListener('touchstart', (e) => {
+      isInteracting = true;
+      if (e.touches && e.touches.length > 0) {
+        applyTilt(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    tiltCard.addEventListener('touchmove', (e) => {
+      if (e.touches && e.touches.length > 0) {
+        applyTilt(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    tiltCard.addEventListener('touchend', () => {
+      isInteracting = false;
+      resetTilt();
+    }, { passive: true });
+
+    // Gyroscope orientation (Mobile tilt)
+    if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission !== 'function') {
+      window.addEventListener('deviceorientation', (e) => {
+        if (!isInteracting && e.gamma !== null && e.beta !== null) {
+          const rotY = Math.max(-7.5, Math.min(7.5, (e.gamma / 25) * 7.5));
+          const rotX = Math.max(-7.5, Math.min(7.5, ((e.beta - 40) / 25) * 7.5));
+          tiltCard.style.animation = 'none';
+          tiltCard.style.transform = `perspective(1000px) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+        }
+      }, { passive: true });
+    }
+
+    // Interactive tap wobble on the Lanyard Badge itself
+    const lanyardBadge = document.querySelector('.lanyard-badge');
+    if (lanyardBadge) {
+      lanyardBadge.addEventListener('click', () => {
+        lanyardBadge.classList.add('wobble');
+        setTimeout(() => lanyardBadge.classList.remove('wobble'), 600);
+      });
+    }
+
+    // Initial ambient motion
+    tiltCard.style.animation = 'cardSubtleFloat 7s ease-in-out infinite alternate';
   }
 
   /* -------------------------------------------------------------
