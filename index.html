@@ -4,249 +4,813 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Akhil Bisen — Full-Stack Software Engineer (MERN & TypeScript) with 2+ years of production experience building high-throughput logistics platforms, real-time WebSocket systems, and scalable APIs.">
+  <meta name="keywords"
+    content="Akhil Bisen, Software Engineer, Full-Stack Developer, MERN, React 19, Node.js, TypeScript, WebSockets, Portfolio, Pune India">
+  <meta name="author" content="Akhil Bisen">
+  <meta name="theme-color" content="#08080a">
+
+  <title>Akhil Bisen — Full-Stack Software Engineer</title>
+
+  <!-- Google Fonts: Archivo (editorial display), Host Grotesk (modern sans), Gochi Hand (organic hand-drawn notes), JetBrains Mono (code/pass) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Gochi+Hand&family=Host+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
-  <title>My Website</title>
 </head>
 
 <body>
-  <!-- Header -->
-  <section id="header">
-    <div class="header container">
-      <div class="nav-bar">
-        <div class="brand">
-          <a href="#hero">
-            <h1>Akhil Bisen</h1>
-          </a>
-        </div>
-        <div class="nav-list">
-          <div class="hamburger">
-            <div class="bar"></div>
+  <!-- Ambient Grain Overlay -->
+  <div class="screen-noise" aria-hidden="true"></div>
+
+  <!-- FLOATING PILL HEADER -->
+  <header class="pill-header" id="nav">
+    <a href="#top" class="nav-logo" aria-label="Akhil Bisen Home">
+      <span class="logo-mark">AB</span>
+      <span class="logo-text">Akhil Bisen</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="ask-btn" type="button" data-open-ai aria-label="Open Ask Akhil AI">
+        <span class="dot-live" aria-hidden="true"></span>
+        <span>Ask Akhil</span>
+      </button>
+      <a href="./doc/AKHIL_BISEN_SoftwareEngineer.pdf" target="_blank" rel="noopener noreferrer" class="cv-pill-btn">
+        <span>Resume</span>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M7 17l9.2-9.2M17 17V7H7" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-stage" id="top" aria-label="Introduction">
+      <!-- Live Meta Row -->
+      <div class="hero-live-meta">
+        <span class="live-pill">
+          <span class="live-dot" aria-hidden="true"></span>
+          <b>Open to work</b> &bull; Full-Stack &amp; MERN Roles
+        </span>
+        <span class="location-pill">Pune, India &bull; <b class="live-clock-ist">--:--:-- IST</b></span>
+      </div>
+
+      <!-- Ambient Kinetic Typography Marquee Background -->
+      <div class="marquee-rows" aria-hidden="true">
+        <div class="marquee-track r1">
+          <div class="marquee-content">
+            <span>FULL-STACK SOFTWARE ENGINEER &bull; MERN ARCHITECTURE &bull; REAL-TIME WEBSOCKETS &bull; REACT 19
+              &bull; SCALABLE REST APIS &bull; </span>
+            <span>FULL-STACK SOFTWARE ENGINEER &bull; MERN ARCHITECTURE &bull; REAL-TIME WEBSOCKETS &bull; REACT 19
+              &bull; SCALABLE REST APIS &bull; </span>
           </div>
-          <ul>
-            <li><a href="#hero" data-after="Home">Home</a></li>
-            <li><a href="#projects" data-after="Projects">Projects</a></li>
-            <li><a href="#about" data-after="About">About</a></li>
-            <li><a href="#contact" data-after="Contact">Contact</a></li>
-          </ul>
         </div>
+        <div class="marquee-track r2">
+          <div class="marquee-content">
+            <span>MONGODB &bull; TYPESCRIPT &bull; NODE.JS &bull; DOCKER &bull; REDUX TOOLKIT &bull; GOOGLE MAPS
+              PLATFORM &bull; CONNECTIPS &bull; </span>
+            <span>MONGODB &bull; TYPESCRIPT &bull; NODE.JS &bull; DOCKER &bull; REDUX TOOLKIT &bull; GOOGLE MAPS
+              PLATFORM &bull; CONNECTIPS &bull; </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Hero Stage Card with 3D Mouse Tilt -->
+      <div class="hero-tilt-wrapper">
+        <div class="hero-card" id="hero-tilt-card">
+          <div class="hero-greeting">
+            <span class="hand-note">Hi, I’m Akhil 👋</span>
+            <span class="hero-tag">OPEN TO WORK &bull; FULL-STACK &bull; ↓</span>
+          </div>
+
+          <h1 class="hero-main-title">
+            Akhil Bisen, Full-Stack Software Engineer. I turn complex logistics, E-commerce &amp; booking platforms into
+            scalable, real-time web products that people <em>just get.</em>
+          </h1>
+
+          <div class="hero-cta-group">
+            <a href="#work" class="btn-pill-primary">
+              <span>See my work</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </a>
+            <button class="btn-pill-secondary" type="button" data-open-ai>
+              <span class="sparkle">✦</span>
+              <span>Ask my AI</span>
+            </button>
+            <a href="./doc/AKHIL_BISEN_SoftwareEngineer.pdf" target="_blank" rel="noopener noreferrer"
+              class="btn-pill-ghost">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <!-- Physical 3D Floating Lanyard Pass Element in Hero -->
+          <div class="hero-badge-wrap" aria-hidden="true">
+            <div class="lanyard-badge">
+              <span class="badge-strap"></span>
+              <span class="badge-clip"></span>
+              <div class="badge-card">
+                <div class="badge-hd">
+                  <span>ENGINEER PASS</span>
+                  <i class="badge-chip">🌻</i>
+                </div>
+                <div class="badge-bd">
+                  <div class="badge-avatar">
+                    <img src="./img/Ak.jpeg" alt="Akhil Bisen">
+                  </div>
+                  <b class="badge-name">Akhil Bisen</b>
+                  <small class="badge-role">Full-Stack Engineer</small>
+                  <dl class="badge-meta">
+                    <dt>Status</dt>
+                    <dd class="ok">Open to work</dd>
+                    <dt>Exp</dt>
+                    <dd>2+ Years</dd>
+                    <dt>Stack</dt>
+                    <dd>MERN &bull; TS</dd>
+                  </dl>
+                  <div class="barcode"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-cue">
+        <a href="#untangle">Scroll to bring into focus &darr;</a>
+      </div>
+    </section>
+
+    <!-- UNTANGLE & PHILOSOPHY SECTION -->
+    <section class="manifesto-section" id="untangle" aria-label="Philosophy">
+      <div class="wrap-wide">
+        <div class="manifesto-grid">
+          <div class="manifesto-main">
+            <div class="manifesto-badge">
+              <span class="pulse-ring"></span>
+              <span>ENGINEERING MINDSET &bull; SYSTEM THINKING</span>
+            </div>
+
+            <h2 class="manifesto-headline">
+              Algorithms solve problems on paper.<br>
+              <span class="manifesto-accent">Architecture</span> makes them survive in <em>production.</em>
+            </h2>
+
+            <p class="manifesto-sub">
+              Most platforms don’t fail because the problem is hard. They fail because nobody <strong>untangled the data
+                flow</strong>.<br>
+              I take messy state pipelines, sprawling logistics, and high-frequency real-time events—and engineer clean,
+              resilient systems that run quietly and effortlessly.
+            </p>
+          </div>
+
+          <div class="manifesto-aside">
+            <div class="terminal-quote-card">
+              <div class="terminal-header">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+                <span class="terminal-title">akhil@engine:~/mindset</span>
+              </div>
+              <div class="terminal-content">
+                <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">cat
+                    philosophy.json</span></div>
+                <div class="terminal-output">
+                  <span class="t-key">"core_rule":</span> <span class="t-val">"Clear contracts over clever
+                    hacks"</span>,<br>
+                  <span class="t-key">"leetcode":</span> <a href="https://leetcode.com/u/Akhil_Bisen024/"
+                    target="_blank" rel="noopener noreferrer" class="t-link">"leetcode.com/u/Akhil_Bisen024/" ↗</a>,<br>
+                  <span class="t-key">"focus":</span> <span class="t-val">"Sub-second sync &bull; Zero state
+                    drift"</span>
+                </div>
+              </div>
+              <div class="sticky-hand-note">
+                <span>"If the data model is clean, the UI practically writes itself."</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metric / Capability Ticker Bar -->
+        <div class="manifesto-stats-row">
+          <div class="m-stat-card">
+            <span class="m-stat-icon">&lt;/&gt;</span>
+            <div class="m-stat-text">
+              <span class="m-stat-title">Algorithmic Rigor</span>
+              <span class="m-stat-desc">DSA &amp; Problem Solving &bull; <a
+                  href="https://leetcode.com/u/Akhil_Bisen024/" target="_blank" rel="noopener noreferrer"
+                  class="stat-highlight">LeetCode Profile ↗</a></span>
+            </div>
+          </div>
+
+          <div class="m-stat-card">
+            <span class="m-stat-icon">&bull;&bull;&bull;</span>
+            <div class="m-stat-text">
+              <span class="m-stat-title">Real-Time Telemetry</span>
+              <span class="m-stat-desc">Sub-second WebSocket routing &amp; live GPS fleet polylines</span>
+            </div>
+          </div>
+
+          <div class="m-stat-card">
+            <span class="m-stat-icon">&dollar;</span>
+            <div class="m-stat-text">
+              <span class="m-stat-title">FinTech Reconciliation</span>
+              <span class="m-stat-desc">eSewa &bull; Khalti &bull; ConnectIPS audit &amp; automated batch payouts</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK (ACCORDION STRIPS) SECTION -->
+    <section class="work-section" id="work" aria-label="Selected work">
+      <div class="wrap-wide">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Selected work</span>
+          <h2 class="section-title">Production systems &amp; web applications</h2>
+          <p class="section-subtitle">Key projects across logistics, vehicle booking, hyperlocal e-commerce, and
+            healthtech. Click any strip to open the case study.</p>
+        </div>
+
+        <div class="work-accordion" id="work-acc">
+          <!-- STRIP 1: SAJILO LIFE LOGISTICS -->
+          <article class="acc-strip active" data-project="sajilo" tabindex="0" role="button" aria-expanded="true">
+            <div class="strip-header">
+              <span class="strip-num">01</span>
+              <div class="strip-title-group">
+                <span class="strip-tag">ENTERPRISE LOGISTICS</span>
+                <h3 class="strip-name">Sajilo Life Delivery Admin</h3>
+              </div>
+              <span class="strip-stack">React 19 &bull; TypeScript &bull; Redux Toolkit &bull; eSewa / Khalti</span>
+              <span class="strip-arrow">&rarr;</span>
+            </div>
+            <div class="strip-preview">
+              <div class="preview-graphic">
+                <div class="mock-browser-bar">
+                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                  <span class="bar-url">admin.sajilolife.internal/logistics</span>
+                </div>
+                <div class="preview-content-box">
+                  <span class="preview-pill">PRODUCTION PLATFORM</span>
+                  <h4>Dynamic Shipping Rate Engine &amp; Payout Audit</h4>
+                  <p>Architected automated COD reconciliation, settlement auditing, municipality tariff overrides, and
+                    batch payout approvals across 20+ modules.</p>
+                  <div class="preview-chips">
+                    <span>eSewa</span><span>Khalti</span><span>Tailwind v4</span><span>Headless
+                      UI</span><span>D3.js</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STRIP 2: GOYATRA VEHICLE BOOKING -->
+          <article class="acc-strip" data-project="goyatra" tabindex="0" role="button" aria-expanded="false">
+            <div class="strip-header">
+              <span class="strip-num">02</span>
+              <div class="strip-title-group">
+                <span class="strip-tag">FULL-STACK MOBILITY</span>
+                <h3 class="strip-name">GoYatra Booking Platform</h3>
+              </div>
+              <span class="strip-stack">React 19 &bull; Node.js &bull; MongoDB &bull; Docker &bull; GitLab CI/CD</span>
+              <span class="strip-arrow">&rarr;</span>
+            </div>
+            <div class="strip-preview">
+              <div class="preview-graphic">
+                <div class="mock-browser-bar">
+                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                  <span class="bar-url">goyatra.com/reservations</span>
+                </div>
+                <div class="preview-content-box">
+                  <span class="preview-pill">VEHICLE DISCOVERY ENGINE</span>
+                  <h4>Dynamic Fare Estimation &amp; Places Autocomplete</h4>
+                  <p>Full-stack vehicle reservation platform featuring Google Maps Places API autocomplete, ConnectIPS
+                    payment gateway, and automated 4-stage GitLab CI/CD.</p>
+                  <div class="preview-chips">
+                    <span>ConnectIPS</span><span>Docker</span><span>Nginx</span><span>Express.js</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STRIP 3: SAJILO LIFE E-COMMERCE -->
+          <article class="acc-strip" data-project="ecommerce" tabindex="0" role="button" aria-expanded="false">
+            <div class="strip-header">
+              <span class="strip-num">03</span>
+              <div class="strip-title-group">
+                <span class="strip-tag">MARKETPLACE PLATFORM</span>
+                <h3 class="strip-name">Sajilo Life Hyperlocal E-Commerce</h3>
+              </div>
+              <span class="strip-stack">React 18 &bull; Redux Toolkit &bull; Evex Integration &bull; Google Maps</span>
+              <span class="strip-arrow">&rarr;</span>
+            </div>
+            <div class="strip-preview">
+              <div class="preview-graphic">
+                <div class="mock-browser-bar">
+                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                  <span class="bar-url">sajilolife.com/marketplace</span>
+                </div>
+                <div class="preview-content-box">
+                  <span class="preview-pill">HYPERLOCAL COMMERCE</span>
+                  <h4>Multi-Vendor Marketplace &amp; Evex Synchronization</h4>
+                  <p>Customer &amp; seller storefronts integrated with Evex for cross-platform order handoff, automated
+                    shipping rate calculation, and live tracking.</p>
+                  <div class="preview-chips">
+                    <span>React Router v6</span><span>Bootstrap 5</span><span>React Hook Form</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STRIP 4: QUICKDOC DOCTOR APPOINTMENT -->
+          <article class="acc-strip" data-project="quickdoc" tabindex="0" role="button" aria-expanded="false">
+            <div class="strip-header">
+              <span class="strip-num">04</span>
+              <div class="strip-title-group">
+                <span class="strip-tag">FULL-STACK HEALTHTECH</span>
+                <h3 class="strip-name">QuickDoc Healthcare App</h3>
+              </div>
+              <span class="strip-stack">React.js &bull; Node.js &bull; Express &bull; MongoDB &bull; AntD</span>
+              <span class="strip-arrow">&rarr;</span>
+            </div>
+            <div class="strip-preview">
+              <div class="preview-image-box">
+                <img src="./img/doc.avif" alt="QuickDoc Appointment Platform">
+                <div class="preview-live-badge">LIVE APPLICATION &bull; DEMO</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STRIP 5: BUYBUDDY E-COMMERCE -->
+          <article class="acc-strip" data-project="buybuddy" tabindex="0" role="button" aria-expanded="false">
+            <div class="strip-header">
+              <span class="strip-num">05</span>
+              <div class="strip-title-group">
+                <span class="strip-tag">REACT SPA</span>
+                <h3 class="strip-name">BuyBuddy Storefront</h3>
+              </div>
+              <span class="strip-stack">React.js &bull; Styled Components &bull; useReducer &bull; Context</span>
+              <span class="strip-arrow">&rarr;</span>
+            </div>
+            <div class="strip-preview">
+              <div class="preview-image-box">
+                <img src="./img/ecc_bg.avif" alt="BuyBuddy Storefront">
+                <div class="preview-live-badge">LIVE APPLICATION &bull; DEMO</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STRIP 6: KYW & HIGHBEATS -->
+          <article class="acc-strip" data-project="kyw" tabindex="0" role="button" aria-expanded="false">
+            <div class="strip-header">
+              <span class="strip-num">06</span>
+              <div class="strip-title-group">
+                <span class="strip-tag">APIS &amp; WEB AUDIO</span>
+                <h3 class="strip-name">KYW Weather &amp; HighBeats</h3>
+              </div>
+              <span class="strip-stack">HTML5 &bull; JavaScript &bull; Web Audio API &bull; OpenWeather</span>
+              <span class="strip-arrow">&rarr;</span>
+            </div>
+            <div class="strip-preview">
+              <div class="preview-image-box">
+                <img src="./img/weather.jpg" alt="Weather and Music Apps">
+                <div class="preview-live-badge">LIVE WEBSITES &bull; DEMO</div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="acc-hint">Hover a strip to inspect it &bull; click to read the full case study &rarr;</p>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION & INTERACTIVE PHYSICAL WORKSPACE -->
+    <section class="about-section" id="about" aria-label="About Akhil">
+      <div class="wrap-wide about-grid">
+        <!-- Story Column -->
+        <div class="about-story-col">
+          <span class="section-eyebrow">About</span>
+          <h2 class="about-heading">
+            I engineer the unseen system.<br>
+            Then I make the interface <em>effortless.</em>
+          </h2>
+
+          <p class="p-lead">
+            Hi, I’m Akhil — a Full-Stack Software Engineer based in Pune, India. My background in Computer Technology
+            (B.E., 8.47 CGPA) gives me an engineering edge: databases, memory layout, and asynchronous network protocols
+            aren’t abstract black boxes.
+          </p>
+
+          <p class="p-body">
+            Over the past two years at <strong>CodeFactory Global Softwares</strong>, I have developed and maintained 5+
+            production-grade web applications across logistics, e-commerce, and vehicle rental systems.
+          </p>
+
+          <p class="p-body">
+            My favourite parts of engineering are the ones that demand structural discipline: an API schema with strict
+            type validation, a WebSocket pipeline that calculates rider ETAs smoothly without jitter, and a reusable
+            React component system developers genuinely love to import.
+          </p>
+
+          <!-- The Path So Far -->
+          <div class="path-card">
+            <span class="path-title">The path so far</span>
+            <ul class="path-list">
+              <li><span class="check">&check;</span> <b>B.E. in Information Technology</b> &mdash; PCE Nagpur (8.47 / 10
+                CGPA)</li>
+              <li><span class="check">&check;</span> <b>Junior Software Engineer</b> &mdash; CodeFactory Global
+                Softwares (May 2024 &ndash; Nov 2026)</li>
+              <li class="next"><span class="arrow">&rarr;</span> <b>Next:</b> Your engineering team?</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Interactive Physical Engineering Desk -->
+        <div class="about-desk-col" id="desk" aria-label="Interactive Workspace">
+          <!-- Item 1: Boarding Pass / Flight Ticket -->
+          <div class="desk-obj" data-o="pass">
+            <div class="boarding-pass">
+              <div class="pass-main">
+                <div class="pass-top">
+                  <span class="pass-label">DEVELOPER FLIGHT PASS</span>
+                  <b class="pass-code">AB &bull; 2026</b>
+                </div>
+                <div class="pass-route">
+                  <strong>PNQ</strong>
+                  <span class="flight-plane"></span>
+                  <strong>YOU</strong>
+                </div>
+                <div class="pass-cities">
+                  <span>Pune, India</span>
+                  <span>Your Engineering Team</span>
+                </div>
+                <div class="pass-meta-row">
+                  <div>
+                    <small>LOCAL TIME</small>
+                    <b class="live-clock-ist">--:-- IST</b>
+                  </div>
+                  <div>
+                    <small>GATE</small>
+                    <b>MERN</b>
+                  </div>
+                  <div>
+                    <small>SEAT</small>
+                    <b>Full-Stack</b>
+                  </div>
+                  <div>
+                    <small>CLASS</small>
+                    <b>Senior / Mid</b>
+                  </div>
+                </div>
+              </div>
+              <div class="pass-stub">
+                <div class="stub-notch"></div>
+                <span>AB &bull; PASS</span>
+                <b>FULL-STACK</b>
+                <div class="stub-barcode"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Off The Clock Cassette Tape -->
+          <div class="desk-obj" data-o="tape">
+            <div class="cassette-tape" id="cassette-tape" role="button" tabindex="0"
+              aria-label="Play lo-fi focus sound">
+              <div class="tape-label">
+                <b>Off the clock, side A</b>
+                <span>tech &bull; coffee &bull; lo-fi beats</span>
+              </div>
+              <div class="tape-wheels">
+                <div class="spool left"><i></i><i></i><i></i></div>
+                <div class="spool right"><i></i><i></i><i></i></div>
+              </div>
+              <span class="tape-status-tag" id="tape-status">Tap to play tape</span>
+            </div>
+          </div>
+
+          <!-- Item 3: Polaroid Photo with Taped Corner -->
+          <div class="desk-obj" data-o="polaroid">
+            <div class="polaroid-card">
+              <div class="masking-tape"></div>
+              <div class="polaroid-photo">
+                <img src="./img/Ak.jpeg" alt="Akhil Bisen portrait">
+              </div>
+              <p class="polaroid-caption">shipping code, probably fixing a 1px gap</p>
+            </div>
+          </div>
+
+          <!-- Item 4: Developer Toolbox Dock -->
+          <div class="desk-obj" data-o="dock">
+            <div class="toolbox-dock">
+              <div class="dock-title">ENGINEERING TOOLBOX</div>
+              <div class="dock-chips">
+                <span>React 19</span>
+                <span>TypeScript</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+                <span>Redux</span>
+                <span>WebSockets</span>
+                <span>Docker</span>
+                <span>Google Maps</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS / HOW I WORK SECTION -->
+    <section class="process-section" id="process" aria-label="How I work">
+      <div class="wrap-wide">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Process</span>
+          <h2 class="section-title">How I build production software</h2>
+          <p class="section-subtitle">Disciplined full-stack execution from technical design to live operational
+            observability.</p>
+        </div>
+
+        <div class="process-grid">
+          <!-- Step 1 -->
+          <div class="process-card">
+            <span class="step-num">01</span>
+            <h3>Untangle &amp; Data Contracts</h3>
+            <p>Every feature begins with data contracts and domain boundaries. I define TypeScript interfaces and API
+              response shapes first, ensuring frontend and backend remain perfectly synchronized without surprises.</p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="process-card">
+            <span class="step-num">02</span>
+            <h3>Schema Design &amp; State</h3>
+            <p>I design indexed MongoDB / relational schemas that avoid high-cardinality bottlenecks, while structuring
+              client-side state in Redux Toolkit with normalized slices for zero redundant re-renders.</p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="process-card">
+            <span class="step-num">03</span>
+            <h3>Real-Time &amp; High-Throughput APIs</h3>
+            <p>Building Express.js microservice endpoints with JWT auth, multi-tier RBAC, and WebSocket event channels
+              for real-time geolocation tracking, animated markers, and dynamic ETA updates.</p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="process-card">
+            <span class="step-num">04</span>
+            <h3>Hardening, CI/CD &amp; Deploy</h3>
+            <p>Multi-stage Docker containerization, SonarQube code quality checks, and automated 4-stage GitLab CI/CD
+              pipelines to guarantee reproducible, zero-downtime production deployments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE BALANCE SHEET SECTION -->
+    <section class="balance-section" id="balance" aria-label="Working with me">
+      <div class="wrap-narrow">
+        <div class="section-title-wrap text-center">
+          <span class="section-eyebrow">The balance sheet</span>
+          <h2 class="section-title">What it’s like working with me</h2>
+        </div>
+
+        <div class="balance-table">
+          <div class="balance-row">
+            <div class="col-bad">
+              <span class="cross">&cross;</span>
+              <span>Spaghetti state &amp; uncontrolled re-renders</span>
+            </div>
+            <div class="col-good">
+              <span class="tick">&check;</span>
+              <span>Normalized Redux slices, custom hooks &amp; memoization</span>
+            </div>
+          </div>
+
+          <div class="balance-row">
+            <div class="col-bad">
+              <span class="cross">&cross;</span>
+              <span>Fragile any-typed endpoints &amp; runtime surprises</span>
+            </div>
+            <div class="col-good">
+              <span class="tick">&check;</span>
+              <span>Strict TypeScript interfaces, JWT validation &amp; RBAC</span>
+            </div>
+          </div>
+
+          <div class="balance-row">
+            <div class="col-bad">
+              <span class="cross">&cross;</span>
+              <span>Slow, non-responsive datatables</span>
+            </div>
+            <div class="col-good">
+              <span class="tick">&check;</span>
+              <span>Debounced search, server-side pagination &amp; virtualized rendering</span>
+            </div>
+          </div>
+
+          <div class="balance-row">
+            <div class="col-bad">
+              <span class="cross">&cross;</span>
+              <span>"It works on my local machine"</span>
+            </div>
+            <div class="col-good">
+              <span class="tick">&check;</span>
+              <span>Docker containers, automated CI/CD pipelines &amp; live health audits</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact" aria-label="Contact">
+      <div class="wrap-wide contact-grid">
+        <div class="contact-lead-col">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="contact-heading">
+            Got something tangled?<br>
+            Let’s make it <em>obvious.</em>
+          </h2>
+          <p class="contact-sub">
+            Available for full-time Full-Stack / MERN engineering roles and high-impact contract systems. Based in Pune,
+            India &bull; open to remote worldwide.
+          </p>
+
+          <div class="contact-direct-box">
+            <div class="direct-row">
+              <span class="direct-label">EMAIL:</span>
+              <a href="mailto:bisenakhil2001@gmail.com" class="direct-val">bisenakhil2001@gmail.com</a>
+              <button class="copy-trigger" data-copy="bisenakhil2001@gmail.com" type="button">Copy</button>
+            </div>
+            <div class="direct-row">
+              <span class="direct-label">PHONE:</span>
+              <a href="tel:+917066235755" class="direct-val">+91 7066235755</a>
+              <button class="copy-trigger" data-copy="+917066235755" type="button">Copy</button>
+            </div>
+            <div class="direct-row">
+              <span class="direct-label">LOCATION:</span>
+              <span class="direct-val">Pune, Maharashtra, India (IST)</span>
+            </div>
+          </div>
+
+          <div class="social-pills">
+            <a href="https://leetcode.com/u/Akhil_Bisen024/" target="_blank" rel="noopener noreferrer"
+              style="color:var(--cyan);border-color:var(--cyan-dim);">LeetCode ↗</a>
+            <a href="https://github.com/Akhil240901" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/akhil-bisen-1200b120b" target="_blank"
+              rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://twitter.com/akhilbisen5" target="_blank" rel="noopener noreferrer">Twitter / X ↗</a>
+            <a href="./doc/AKHIL_BISEN_SoftwareEngineer.pdf" target="_blank" rel="noopener noreferrer">Resume PDF ↗</a>
+          </div>
+        </div>
+
+        <div class="contact-form-col">
+          <form class="contact-card-form" id="contact-form" novalidate>
+            <div class="form-hd">
+              <span>DIRECT DISPATCH</span>
+              <span class="form-secure-badge">End-to-End Encrypted</span>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Alex Mercer" required>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-email">Email Address</label>
+              <input type="email" id="sender-email" name="email" placeholder="alex@company.com" required>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4"
+                placeholder="Tell me about your team, platform, or project requirements..." required></textarea>
+            </div>
+
+            <div id="form-status" class="form-status-msg" aria-live="polite"></div>
+
+            <button type="submit" class="submit-pill-btn">
+              <span>Transmit Message</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap-wide footer-flex">
+      <div class="footer-left">
+        <span class="footer-logo">AB &bull; Akhil Bisen</span>
+        <span class="footer-meta">Full-Stack Software Engineer &bull; Pune, India</span>
+      </div>
+      <div class="footer-right">
+        <span>&copy; 2026 Akhil Bisen. Built with precision, performance &amp; structural clarity.</span>
       </div>
     </div>
-  </section>
-  <!-- End Header -->
+  </footer>
 
-
-  <!-- Hero Section  -->
-  <section id="hero">
-    <div class="hero container">
-      <div>
-        <h1>Hello, <span></span></h1>
-        <h1>My Name is <span></span></h1>
-        <h1><b>Akhil</b> <span></span></h1>
-        <a href="#projects" type="button" class="cta">Portfolio</a>
+  <!-- CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="case-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn" type="button" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="modal-sub" id="modal-subtitle">Case Study</span>
+        <h3 class="modal-title" id="modal-title">Project Title</h3>
+        <div class="modal-tags" id="modal-tags"></div>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-pill-primary" id="modal-live-link">
+          <span>View Live Demo</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+        </a>
       </div>
     </div>
-  </section>
-  <!-- End Hero Section  -->
+  </div>
 
-
-
-  <!-- Projects Section -->
-  <section id="projects">
-    <div class="projects container">
-      <div class="projects-header">
-        <h1 class="section-title">Recent <span>Projects</span></h1>
+  <!-- "ASK AKHIL" AI ASSISTANT MODAL -->
+  <div class="modal-backdrop" id="ai-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="ai-modal-card">
+      <div class="ai-modal-header">
+        <div class="ai-header-left">
+          <span class="ai-avatar">AB</span>
+          <div>
+            <b>Ask Akhil AI</b>
+            <small>Interactive Engineer Portfolio Assistant</small>
+          </div>
+        </div>
+        <button class="modal-close" id="ai-close-btn" type="button" aria-label="Close AI modal">&times;</button>
       </div>
-      <div class="all-projects">
-        <div class="project-item">
-          <div class="project-info">
-            <h1>Project 1</h1>
-            <br>
-            <h2>QUICKDOC</h2>
-            <p> QuicDoc is a Doctor Booking Web App that enables users to find, schedule, and manage medical
-              appointments
-              efficiently.and enhance user experience and operational efficiency.</p>
-            <p><Span>Tech used : </Span> React.js | Redux Toolkit | React Router | Node.js | Express | MongoDB | Antd |
-              CSS</p>
-            <a href="https://doctorapp-9gqz.onrender.com/" type="button" class="pBtn">view demo</a>
-          </div>
-          <div class="project-img">
-            <img src="./img/doc.avif" alt="img">
-          </div>
+
+      <div class="ai-chat-log" id="ai-chat-log">
+        <div class="ai-msg bot">
+          Hi! I’m Akhil’s interactive portfolio assistant. Ask me about his tech stack, production experience, Sajilo
+          Life logistics platform, WebSockets work, or availability!
         </div>
-        <div class="project-item">
-          <div class="project-info">
-            <h1>Project 2</h1>
-            <br>
-            <h2>BUYBUDDY</h2>
-            <p>Welcome to our cutting-edge online shopping experience powered by React.js! Explore a seamless and
-              intuitive e-commerce journey designed to elevate your shopping satisfaction. Our website is crafted with
-              precision and enhanced with the latest web technologies to provide you with a dynamic and responsive
-              shopping environment.</p>
-            <p><Span>Tech used : </Span>React.js | Javascript | Styled Component | Use reducer</p>
-            <a href="https://akhil-ecommerce.netlify.app" type="button" class="pBtn">view demo</a>
-          </div>
-          <div class="project-img">
-            <img src="./img/ecc_bg.avif" alt="img">
-          </div>
-        </div>
-
-
-        <!-- 
-        <div class="project-item">
-          <div class="project-info">
-            <h1>Project 3</h1>
-            <br>
-            <h2>PERSONALISED YOUTUBE</h2>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad, iusto cupiditate voluptatum impedit unde
-              rem ipsa distinctio illum quae mollitia ut, accusantium eius odio ducimus illo neque atque libero non sunt
-              harum? Ipsum repellat animi, fugit architecto voluptatum odit et!</p>
-            <a href="" type="button" class="pBtn">view demo</a>  
-          </div>
-          <div class="project-img">
-            <img src="./img/utube.avif" alt="img">
-          </div>
-        </div>
-        -->
-
-        <div class="project-item">
-          <div class="project-info">
-            <h1>Project 3</h1>
-            <br>
-            <h2>KYW-Know Your Weather</h2>
-            <p>You will get to know about your cities temperature,humidity,wind speed by searching your city name in
-              search box</p>
-
-            <p><Span>Tech used : </Span> HTML | Bootstrap | Javascript </p>
-            <a href="https://akhil-weatherapp.netlify.app" type="button" class="pBtn">view demo</a>
-          </div>
-          <div class="project-img">
-            <img src="./img/weather.jpg" alt="img">
-          </div>
-        </div>
-
-        <div class="project-item">
-          <div class="project-info">
-            <h1>Project 4</h1>
-            <br>
-            <h2>HIGHBEATS</h2>
-            <p>Play All the Non copyrights song </p>
-            <p><Span>Tech used : </Span> HTML | Javascript | CSS</p>
-            <a href="https://akhil-music-app.netlify.app" type="button" class="pBtn">view demo</a>
-          </div>
-          <div class="project-img">
-            <img src="./img/music.jpeg" alt="img">
-          </div>
-        </div>
-
       </div>
+
+      <div class="ai-quick-prompts">
+        <button class="ai-chip" type="button">What is Akhil's tech stack?</button>
+        <button class="ai-chip" type="button">LeetCode &amp; Problem Solving</button>
+        <button class="ai-chip" type="button">Tell me about Sajilo Life logistics</button>
+        <button class="ai-chip" type="button">WebSockets &amp; GPS experience</button>
+        <button class="ai-chip" type="button">Is he open to full-time roles?</button>
+      </div>
+
+      <form class="ai-input-form" id="ai-form">
+        <input type="text" id="ai-input" placeholder="Type a question about Akhil's engineering work..."
+          autocomplete="off">
+        <button type="submit" class="ai-send-btn" aria-label="Send query">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="22" y1="2" x2="11" y2="13" />
+            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+          </svg>
+        </button>
+      </form>
     </div>
-  </section>
-  <!-- End Projects Section -->
+  </div>
 
-  <!-- About Section -->
-  <section id="about">
-    <div class="about container">
-      <div class="col-left">
-        <div class="about-img">
-          <img src="./img/Ak.jpeg" alt="img">
-        </div>
-      </div>
-      <div class="col-right">
-        <h1 class="section-title">About <span>me</span></h1>
-        <h2> <b>MERN Stack Developer | Full-Stack Web Developer </b></h2>
-        <p>I am a MERN Stack Developer focused on building scalable, high-performance web applications. Proficient in
-          MongoDB, Express.js, React.js, and Node.js, I craft seamless user experiences and robust backend solutions.
+  <!-- FLOATING ASK AI BUTTON (BOTTOM RIGHT) -->
+  <button class="fab-ai-btn" type="button" data-open-ai aria-label="Open Ask Akhil Assistant">
+    <span class="fab-dot"></span>
+    <span class="fab-text">Ask AI</span>
+  </button>
 
-          With expertise in Tailwind CSS, Bootstrap, and Ant Design (AntD), I create responsive and visually appealing
-          interfaces. Additionally, my Java knowledge in problem-solving, data structures, and algorithms enhances my
-          ability to write optimized, efficient code. Passionate about continuous learning, I stay updated with the
-          latest technologies to deliver innovative solutions.</p>
-        <a href="./doc/akhil.pdf" class="cta">Download Resume</a>
-      </div>
-    </div>
-  </section>
-  <!-- End About Section -->
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-notification" id="toast-notification" role="status" aria-live="polite"></div>
 
-  <!-- Contact Section -->
-  <section id="contact">
-    <div class="contact container">
-      <div>
-        <h1 class="section-title">Contact <span>info</span></h1>
-      </div>
-      <br>
-      <div class="contact-items">
-        <div class="contact-item">
-          <div class="icon">
-            <a href="tel:+917066235755">
-              <img src="https://img.icons8.com/bubbles/100/000000/phone.png" /></a>
-          </div>
-          <div class="contact-info">
-            <h3>Call me</h3>
-
-          </div>
-        </div>
-
-        <div class="contact-item">
-          <div class="icon">
-            <a href="mailto:bisenakhil2001@gmail.com">
-              <img src="https://img.icons8.com/bubbles/100/000000/new-post.png" /></a>
-          </div>
-          <div class="contact-info">
-            <h3>Drop an Email</h3>
-          </div>
-        </div>
-
-        <div class="contact-item">
-          <div class="icon">
-            <a href="https://www.linkedin.com/in/akhil-bisen-1200b120b">
-              <img src="https://img.icons8.com/bubbles/50/linkedin.png" alt="linkedin" /></a>
-          </div>
-          <div class="contact-info">
-            <h3>Connect on Linkedin</h3>
-          </div>
-        </div>
-
-        <div class="contact-item">
-          <div class="icon">
-            <a href="https://github.com/Akhil240901">
-              <img width="50" height="50" src="https://img.icons8.com/bubbles/50/github.png" alt="github" /></a>
-          </div>
-          <div class="contact-info">
-            <h3>Github</h3>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-  <!-- End Contact Section -->
-
-  <!-- Footer -->
-  <section id="footer">
-    <div class="footer container">
-      <div class="brand">
-        <h1><span>A</span>khil <span>B</span>isen</h1>
-      </div>
-      <h2>Follow me on my social media accounts</h2>
-      <div class="social-icon">
-        <div class="social-item">
-          <a href="https://twitter.com/akhilbisen5">
-          </a>
-        </div>
-        <div class="social-item">
-          <a href="https://www.instagram.com/accounts/onetap/?next=%2F">
-            <img width="48" height="48" src="https://img.icons8.com/bubbles/100/000000/instagram-new.png" /></a>
-        </div>
-        <div class="social-item">
-          <a href="https://www.linkedin.com/in/akhil-bisen-1200b120b">
-            <img width="48" height="48" src="https://img.icons8.com/bubbles/50/linkedin.png" alt="linkedin" /></a>
-        </div>
-      </div>
-      <p>Copyright © 2024 Akhil. All rights reserved</p>
-    </div>
-  </section>
-  <!-- End Footer -->
-  <script src="./app.js"></script>
+  <!-- Scripts -->
+  <script src="./js/app.js"></script>
 </body>
 
 </html>
